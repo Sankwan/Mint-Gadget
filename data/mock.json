@@ -1,0 +1,269 @@
+{
+  "collections": [
+    {
+      "_id": "collection-laptops",
+      "title": "Laptops",
+      "slug": {
+        "current": "laptops"
+      },
+      "description": "Powerful laptops for work and play",
+      "image": {
+        "asset": {
+          "_ref": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&auto=format&fit=crop&q=60"
+        }
+      }
+    },
+    {
+      "_id": "collection-smartphones",
+      "title": "Smartphones",
+      "slug": {
+        "current": "smartphones"
+      },
+      "description": "Latest smartphones with cutting-edge technology",
+      "image": {
+        "asset": {
+          "_ref": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800&auto=format&fit=crop&q=60"
+        }
+      }
+    },
+    {
+      "_id": "collection-wearables",
+      "title": "Wearables",
+      "slug": {
+        "current": "wearables"
+      },
+      "description": "Smart watches and fitness trackers",
+      "image": {
+        "asset": {
+          "_ref": "https://images.unsplash.com/photo-1544117519-31a4b719223d?w=800&auto=format&fit=crop&q=60"
+        }
+      }
+    },
+    {
+      "_id": "collection-accessories",
+      "title": "Accessories",
+      "slug": {
+        "current": "accessories"
+      },
+      "description": "Essential gadget accessories",
+      "image": {
+        "asset": {
+          "_ref": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=800&auto=format&fit=crop&q=60"
+        }
+      }
+    }
+  ],
+  "products": [
+    {
+      "_id": "product-macbook-pro",
+      "title": "MacBook Pro 16-inch",
+      "slug": {
+        "current": "macbook-pro-16"
+      },
+      "defaultProductVariant": {
+        "title": "MacBook Pro 16-inch",
+        "price": 2499.99,
+        "sku": "MBP16-001",
+        "images": [
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&auto=format&fit=crop&q=60"
+            }
+          },
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=800&auto=format&fit=crop&q=60"
+            }
+          }
+        ]
+      },
+      "collections": [
+        { "_ref": "collection-laptops" }
+      ],
+      "description": "Powerful laptop for professionals with M2 Pro chip"
+    },
+    {
+      "_id": "product-iphone-15",
+      "title": "iPhone 15 Pro Max",
+      "slug": {
+        "current": "iphone-15-pro-max"
+      },
+      "defaultProductVariant": {
+        "title": "iPhone 15 Pro Max",
+        "price": 1199.99,
+        "sku": "IP15PM-001",
+        "images": [
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800&auto=format&fit=crop&q=60"
+            }
+          },
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1697487942958-55fea07eb238?w=800&auto=format&fit=crop&q=60"
+            }
+          }
+        ]
+      },
+      "collections": [
+        { "_ref": "collection-smartphones" }
+      ],
+      "description": "Latest iPhone with pro camera system"
+    },
+    {
+      "_id": "product-apple-watch",
+      "title": "Apple Watch Series 9",
+      "slug": {
+        "current": "apple-watch-series-9"
+      },
+      "defaultProductVariant": {
+        "title": "Apple Watch Series 9",
+        "price": 399.99,
+        "sku": "AWS9-001",
+        "images": [
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1544117519-31a4b719223d?w=800&auto=format&fit=crop&q=60"
+            }
+          },
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800&auto=format&fit=crop&q=60"
+            }
+          }
+        ]
+      },
+      "collections": [
+        { "_ref": "collection-wearables" }
+      ],
+      "description": "Advanced health and fitness companion"
+    },
+    {
+      "_id": "product-airpods-pro",
+      "title": "AirPods Pro 2nd Gen",
+      "slug": {
+        "current": "airpods-pro-2"
+      },
+      "defaultProductVariant": {
+        "title": "AirPods Pro 2nd Gen",
+        "price": 249.99,
+        "sku": "APP2-001",
+        "images": [
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=800&auto=format&fit=crop&q=60"
+            }
+          },
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=800&auto=format&fit=crop&q=60"
+            }
+          }
+        ]
+      },
+      "collections": [
+        { "_ref": "collection-accessories" }
+      ],
+      "description": "Active noise cancelling earbuds"
+    },
+    {
+      "_id": "product-ipad-pro",
+      "title": "iPad Pro 12.9-inch",
+      "slug": {
+        "current": "ipad-pro-12-9"
+      },
+      "defaultProductVariant": {
+        "title": "iPad Pro 12.9-inch",
+        "price": 1099.99,
+        "sku": "IPP129-001",
+        "images": [
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&auto=format&fit=crop&q=60"
+            }
+          },
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=800&auto=format&fit=crop&q=60"
+            }
+          }
+        ]
+      },
+      "collections": [
+        { "_ref": "collection-laptops" }
+      ],
+      "description": "The ultimate iPad experience"
+    },
+    {
+      "_id": "product-magic-keyboard",
+      "title": "Magic Keyboard",
+      "slug": {
+        "current": "magic-keyboard"
+      },
+      "defaultProductVariant": {
+        "title": "Magic Keyboard",
+        "price": 299.99,
+        "sku": "MK-001",
+        "images": [
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800&auto=format&fit=crop&q=60"
+            }
+          },
+          {
+            "asset": {
+              "_ref": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&auto=format&fit=crop&q=60"
+            }
+          }
+        ]
+      },
+      "collections": [
+        { "_ref": "collection-accessories" }
+      ],
+      "description": "Premium keyboard with trackpad for iPad Pro"
+    }
+  ],
+  "site": {
+    "title": "Mint Gadget",
+    "description": "Premium tech gadgets and accessories",
+    "logo": {
+      "asset": {
+        "_ref": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&auto=format&fit=crop&q=60"
+      }
+    },
+    "navigation": {
+      "main": [
+        {
+          "title": "Home",
+          "slug": "/"
+        },
+        {
+          "title": "Collections",
+          "slug": "/collections"
+        },
+        {
+          "title": "Products",
+          "slug": "/products"
+        }
+      ],
+      "footer": [
+        {
+          "title": "About",
+          "slug": "/about"
+        },
+        {
+          "title": "Privacy Policy",
+          "slug": "/privacy"
+        },
+        {
+          "title": "Terms of Service",
+          "slug": "/terms"
+        },
+        {
+          "title": "Contact",
+          "slug": "/contact"
+        }
+      ]
+    }
+  }
+}
